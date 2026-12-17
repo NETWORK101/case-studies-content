@@ -47,7 +47,7 @@ Task: As Senior Director of Product Design leading an international organization
 
 Action: Our team designed the UX architecture for Setup with Agentforce (conversational admin tasks), Flow AI (AI-powered flow generation and documentation), and Flow Testing & Debugging (unified test mode with stack traces, variable watch, and AI-powered regression testing). We also integrated DevOps Center for agent-operated release pipelines.
 
-Result: All three capabilities shipped and were showcased at Dreamforce '25. The platform now powers 63%+ of all Agentforce agent actions (55.1% Flow + 8.3% Invocable Actions), with 19.9M agent invocations running through Flow.
+Result: Salesforce publicly documents the use of Flow to execute agent actions.
 
 Key metrics:
 
